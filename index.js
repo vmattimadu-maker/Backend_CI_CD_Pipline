@@ -1,0 +1,1 @@
+console.log("Inside Index.js file(Hello");
